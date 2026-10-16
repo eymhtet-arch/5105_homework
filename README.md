@@ -1,2 +1,2 @@
-# 5105_homework1
+# ECON 5105 Homework Repo
 # Name: Eaint Yee Mon Htet
